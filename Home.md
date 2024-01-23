@@ -139,3 +139,9 @@ to the userspace tlshd service and subsequently block until the handshake
 process is completed.
 
 See [man](https://github.com/lxin/quic/wiki/man) for more details.
+
+Contribution
+============
+- fork https://github.com/lxin/quic.git
+- make changes
+- submit a Pull Request
