@@ -138,4 +138,4 @@ APIs from net/handshake/. They are employed to dispatch the handshake request
 to the userspace tlshd service and subsequently block until the handshake
 process is completed.
 
-See https://github.com/lxin/quic/ for more details.
+See [man](https://github.com/lxin/quic/wiki/man) for more details.
