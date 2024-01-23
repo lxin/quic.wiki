@@ -142,6 +142,6 @@ See [man](https://github.com/lxin/quic/wiki/man) for more details.
 
 Contribution
 ============
-- fork https://github.com/lxin/quic.git
-- make changes
-- submit a Pull Request
+fork https://github.com/lxin/quic.git
+make changes
+submit a Pull Request
