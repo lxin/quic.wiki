@@ -349,17 +349,6 @@ for writing only, and the parameter type is:
 
 to tell kernel the new local address to bind.
 
-QUIC_SOCKOPT_CONGESTION_CONTROL
--------------------------------
-
-This option is used to get or set the congestion control algorithm.
-
-for reading and writing, and the parameter type is:
-
-    uint8_t;
-
-Currently only support one value QUIC_CONG_ALG_RENO, which is also the default value.
-
 QUIC_SOCKOPT_KEY_UPDATE
 -----------------------
 
