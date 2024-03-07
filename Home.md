@@ -20,6 +20,7 @@ This implementation offers fundamental support for the following RFCs:
 - RFC9002 - QUIC Loss Detection and Congestion Control
 - RFC9221 - An Unreliable Datagram Extension to QUIC
 - RFC9287 - Greasing the QUIC Bit
+- RFC9368 - Compatible Version Negotiation for QUIC
 - RFC9369 - QUIC Version 2
 - Handshake APIs for tlshd Use - NFS/SMB over QUIC
 
