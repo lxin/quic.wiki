@@ -341,7 +341,7 @@ closing. All three are 0 or null by default.
 QUIC_SOCKOPT_CONNECTION_MIGRATION
 ---------------------------------
 
-This option is used to initiate a connection migration.
+This option is used to initiate a connection migration. It can also be used to set preferred_address transport param before handshake.
 
 for writing only, and the parameter type is:
 
