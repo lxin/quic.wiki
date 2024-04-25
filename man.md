@@ -112,11 +112,11 @@ Note that it also provides some equivalent flags when using flags in send() and 
 
 - send():
 
-      MSG_NEW ( | MSG_STREAM_UNI)
+      MSG_SYN ( | MSG_STREAM_UNI)
       MSG_FIN
       MSG_DATAGRAM
 
-as stream_id can not be passed into kernel without cmsg, send() with MSG_NEW will open the next available stream, and MSG_STREAM_UNI points the type of the stream
+as stream_id can not be passed into kernel without cmsg, send() with MSG_SYN will open the next available stream, and MSG_STREAM_UNI points the type of the stream
 to unidirectional.
 
 QUIC_HANDSHAKE_INFO
